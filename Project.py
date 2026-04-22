@@ -25,7 +25,7 @@ from sklearn.impute import KNNImputer
 
 
 # 'r' before the string tells Python to ignore the backslashes
-df = pd.read_csv(r"D:\Thanaphol work\2018_Financial_Data.csv")
+df = pd.read_csv(r"C:\Users\asjfj\OneDrive\Documents\GitHub\w1996563Thanaphol-Prototype\2018_Financial_Data.csv")
 
 # This will show you the first 5 rows to make sure it worked
 print(df.head())
