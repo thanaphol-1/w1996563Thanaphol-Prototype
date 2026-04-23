@@ -20,7 +20,7 @@ from sklearn.impute import KNNImputer
 
 warnings.filterwarnings("ignore")
 
-
+#/to run: python -m streamlit run app.py
 st.set_page_config(page_title="Financial Sector Model Dashboard", layout="wide")
 
 
